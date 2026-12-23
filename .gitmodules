@@ -1,6 +1,6 @@
 [submodule "lpu"]
 	path = lpu
-	url = git@github.com:akivajp/lpu
+	url = ../lpu.git
 [submodule "lpu-nn"]
 	path = lpu-nn
-	url = git@github.com:akivajp/lpu-nn
+	url = ../lpu-nn.git
